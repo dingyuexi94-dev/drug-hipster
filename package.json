@@ -1,0 +1,25 @@
+{
+  "name": "drug-hipster",
+  "version": "3.0.0-rc.1",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/rules.mjs && node tests/play.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:rc": "node tests/economy.mjs && node tests/season.mjs && node tests/english.mjs && node tests/trader.mjs"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.6"
+  }
+}
