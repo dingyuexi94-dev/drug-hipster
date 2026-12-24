@@ -1,0 +1,10 @@
+node_modules/
+*.local
+.env*
+test-results/
+dist/
+.vite/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
